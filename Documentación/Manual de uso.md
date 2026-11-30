@@ -98,13 +98,15 @@ Los botones **Visibles / Eliminados / Todos** muestran los clientes activos, los
 1. Tocá **Nuevo Pedido** (desde Distribución, Agenda, Reparto o el inicio), o **Pedido** en la ficha del cliente o en un contacto de la Agenda: en ese caso el cliente ya viene elegido.
 2. En **Cliente**, escribí parte del nombre o el número y elegilo de la lista.
 3. Elegí la **Fecha de Entrega**. La fecha del pedido se pone sola.
-4. En **Productos que compra el cliente**, escribí la cantidad del producto y tocá **Agregar** (o Enter). Repetí por cada producto. Si corresponde, marcá antes:
+4. En **Agregar Producto o Tarea**, dejá el **Tipo** en *Producto* y elegí el producto en **Producto/Tarea**. La lista muestra solo los productos que compra ese cliente y, al elegir uno, el **Precio** se completa solo con el de su lista (se puede cambiar). Escribí la **Cantidad** y tocá **Agregar** (o Enter). Repetí por cada producto.
+5. **Si el producto no está en la lista del cliente**, tocá el botón del carrito con el **+** que está al lado de Producto/Tarea. Se abre la ventana **Producto nuevo para el cliente**, con el catálogo completo: los productos que el cliente ya tiene aparecen en rojo, con la leyenda *(ya está en su lista)*, y no se pueden elegir. Elegí el producto, o marcá **No está en el catálogo: crear producto nuevo** y cargá el nombre y el IVA. Cargá el precio y la fecha de cotización y tocá **Agregar a la lista**. Queda guardado para los próximos pedidos y ya elegido en el pedido, con su precio, para que cargues la cantidad.
+6. Para una **tarea**, cambiá el **Tipo** a *Tarea*, elegila, escribí el **Detalle** y tocá **Agregar**. Un pedido puede tener solo tareas.
+7. Revisá la tabla **Detalles del Pedido**: ahí podés corregir precio, cantidad y detalle, y tildar en cada línea:
    - **Flag:** figura en el pedido y no en la planilla de reparto; las unidades cuentan para el volumen de la camioneta.
    - **S/C:** sin cargo.
    - **Retirar:** mercadería a retirar.
-5. **Si el producto no está en la lista del cliente**, agregalo en **¿No está en la lista?**: elegilo del catálogo o marcá **crear producto nuevo**, cargá el precio y tocá **Agregar a la lista**. Queda guardado para los próximos pedidos.
-6. Para una **tarea**, elegila, escribí el **Detalle** y tocá **Agregar tarea**. Un pedido puede tener solo tareas.
-7. Revisá la tabla **Detalles del Pedido**: ahí podés corregir precio, cantidad, marcas y detalle. Para quitar una línea, usá la **X**.
+
+   Para quitar una línea, usá la **X**.
 8. Si hace falta, escribí **Observaciones** y tocá **Guardar Pedido**.
 
 Los totales incluyen IVA: 10,5 % o 21 % según el producto, igual que en el sistema anterior. Las líneas con Flag, S/C o Retirar también suman su precio al total.

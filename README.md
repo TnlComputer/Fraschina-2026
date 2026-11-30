@@ -25,8 +25,10 @@ Venta y reparto a clientes propios (panaderías, comercios, industrias).
   nombre de fantasía, de la razón social o el número de cliente; la lista se filtra mientras se
   escribe y sin escribir nada se despliega completa.
 - **Pedidos:** alta y modificación de pedidos con productos y tareas (cada tarea con su detalle),
-  desde la ficha del cliente, la Agenda o el Reparto. Muestra la lista de productos del cliente y
-  permite sumarle los que no tiene. Cada línea puede llevar las marcas *Flag*, *S/C* y *Retirar*
+  desde la ficha del cliente, la Agenda o el Reparto. El producto se elige de un desplegable con
+  solo los productos del cliente y trae el precio de su lista; el botón del carrito abre una
+  ventana para sumarle uno del catálogo (los que ya tiene figuran en rojo y no se pueden elegir)
+  o crear uno nuevo. Cada línea del detalle puede llevar las marcas *Flag*, *S/C* y *Retirar*
   (columnas `bandera`, `cambiar` y `retirar`); el Flag figura en el pedido y no en el reparto. Los
   totales se calculan con IVA (10,5 % o 21 % según el producto) e incluyen las líneas marcadas,
   igual que el sistema anterior.

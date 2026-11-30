@@ -124,9 +124,9 @@ class DistribucionProductosClienteTest extends TestCase
         $this->get("/distribucion/{$this->cliente}")->assertOk()->assertSee('Harina 000')
             ->assertSee('Agregar producto')->assertSee(route('distribucion_pedido.create', ['cliente' => $this->cliente]), false);
         $this->get("/distribucion_pedido/create?cliente={$this->cliente}")->assertOk()
-            ->assertSee('value="' . $this->cliente . '" selected', false)->assertSee('Agregar producto al cliente');
+            ->assertSee('value="' . $this->cliente . '" selected', false)->assertSee('Agregar Producto o Tarea')->assertSee('Producto nuevo para el cliente')->assertSee('Flag');
         $this->pedir();
-        $this->get('/distribucion_pedido/' . DistribucionNroPedidos::value('id') . '/edit')->assertOk()->assertSee('Agregar producto al cliente');
+        $this->get('/distribucion_pedido/' . DistribucionNroPedidos::value('id') . '/edit')->assertOk()->assertSee('Agregar Producto o Tarea')->assertSee('Producto nuevo para el cliente')->assertSee('Flag');
         $this->get("/distribucion/{$this->cliente}/productos/imprimir")->assertOk()->assertHeader('Content-Type', 'application/pdf');
     }
 
